@@ -9,17 +9,8 @@ Claude Code skill for building Farcaster Mini Apps (formerly Frames v2) - web ap
 
 ## Installation
 
-### Via npx (Recommended)
-
 ```bash
-npx add-skill your-username/farcaster-miniapps
-```
-
-### Via Claude Code Plugin
-
-```bash
-/plugin marketplace add your-username/farcaster-miniapps
-/plugin install farcaster-miniapps@your-username/farcaster-miniapps
+npx skills add https://github.com/0xSardius/farcaster-miniapps --skill farcaster-miniapps
 ```
 
 ## What This Skill Covers
@@ -117,6 +108,8 @@ skills/farcaster-miniapps/
 ├── SKILL.md                      # Main skill file
 └── references/
     ├── sdk-actions.md            # Complete SDK actions reference
+    ├── authentication.md         # Quick Auth, SIWF, sessions
+    ├── wallets.md                # Ethereum & Solana integration
     └── troubleshooting.md        # Common issues and solutions
 ```
 
